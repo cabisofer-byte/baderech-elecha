@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בדרך אליך</title>
+<meta name="claude:search" content="בדרך אליך, אתר הזמנת משלוחים בעברית לחברת שליחויות: שליחים על אופנוע ורכב בכל הארץ, איסוף מיידי תוך שעה, מהיום להיום ומהיום למחר. הלקוח ממלא איסוף ומסירה, רואה מחיר משוער לפי מרחק ושולח את ההזמנה בוואטסאפ. עיצוב צהוב לוחית רישוי עם איור של שליח על קטנוע. Courier booking website, delivery order form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Rubik:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/* צהוב לוחית רישוי ישראלית, שחור, וכחול הפס שבצד הלוחית */
+:root{color-scheme:light dark;--y:#ffcc00;--k:#16161a;--blue:#0a3fa8;--bg:light-dark(#fff,#15161a);--ink:light-dark(#16161a,#f4f3ec);--mute:light-dark(#55555c,#b5b4ad);--soft:light-dark(#fff5c9,#25241c);--line:light-dark(#d9d8d0,#3d3d42);--lk:light-dark(#0a3fa8,#a3bfff);--err:light-dark(#b3201a,#ff9b92)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Assistant,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.btn,.plate{font-family:Rubik,Arial,sans-serif}
+h1,h2,h3,p{margin:0}h1,h2{font-weight:800;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,60px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:21px;font-weight:700;line-height:1.25}
+a{color:var(--lk)}
+.band{padding:clamp(40px,6vw,80px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 24px;border:2px solid var(--k);border-radius:10px;background:var(--k);color:#fff;font-weight:700;font-size:17px;text-decoration:none;cursor:pointer;text-align:center}
+.btn.alt{background:transparent;color:var(--k)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.hide{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--k);padding:10px max(5vw,16px)}
+.top .in{display:flex;align-items:center;gap:22px}
+.plate{display:inline-flex;align-items:stretch;background:var(--y);color:#16161a;border:2px solid #16161a;border-radius:7px;overflow:hidden;font-weight:800;font-size:23px;line-height:1;text-decoration:none}
+.plate i{width:27px;background:var(--blue);display:grid;place-items:center}.plate b{padding:9px 12px;white-space:nowrap}
+.top nav{display:flex;gap:4px;margin-inline-start:auto}.top nav a{color:var(--ink);text-decoration:none;font-weight:600;padding:10px}
+.top nav a:hover{text-decoration:underline}
+.top .btn{min-height:44px;padding:6px 18px;font-size:16px;background:var(--blue);border-color:var(--blue)}
+@media(max-width:760px){.top nav{display:none}.top .btn{margin-inline-start:auto}}
+</style>
+<header class="top"><div class="in">
+<a class="plate" href="#top" aria-label="בדרך אליך, לראש הדף"><i><svg viewBox="0 0 20 26" width="15" aria-hidden="true"><path d="M10 1a9 9 0 0 1 9 9c0 6-9 15-9 15S1 16 1 10a9 9 0 0 1 9-9z" fill="#fff"/><circle cx="10" cy="10" r="3.6" fill="#0a3fa8"/></svg></i><b>בדרך אליך</b></a>
+<nav aria-label="ראשי"><a href="#services">שירותים</a><a href="#prices">מחירון</a><a href="#world">לחו״ל</a><a href="#contact">צור קשר</a></nav>
+<a class="btn" href="#order">הזמנת שליח</a>
+</div></header>
+
+<style>
+.hero{background:var(--y);color:#16161a;overflow:hidden}
+.hero .in{max-width:1280px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:end}
+.hero .t{padding:clamp(32px,5vw,76px) 0;padding-inline-start:max(5vw,16px);align-self:center}
+.hero p{font-size:20px;line-height:1.5;margin:18px 0 26px;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero svg{display:block;width:100%;height:auto;overflow:visible}.hero .t{position:relative;z-index:1;padding-bottom:max(130px,11vw)}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}.hero .t{padding-inline-end:max(5vw,16px);padding-bottom:8px}.hero p{font-size:18px}}
+</style>
+<section class="hero" id="top"><div class="in">
+<div class="t">
+<h1>השליח כבר בדרך אליך, תוך שעה ובכל הארץ</h1>
+<p>שירותי אקספרס עם שליחים על אופנוע ורכב, מפוזרים מהצפון ועד הדרום. אוספים מכם ומוסרים ישירות ליעד.</p>
+<div class="cta"><a class="btn" href="#order">הזמנה וחישוב מחיר</a><a class="btn alt" data-wa="שלום, אשמח לפרטים על משלוח">וואטסאפ</a></div>
+</div>
+<svg viewBox="0 0 1000 640" role="img" aria-label="שליח על קטנוע עם ארגז משלוחים, ומאחוריו רכב משלוחים">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffcc00"/><stop offset="1" stop-color="#ffe27a"/></linearGradient><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe4ff"/><stop offset="1" stop-color="#7ea9e8"/></linearGradient></defs>
+<rect x="-2000" width="5000" height="560" fill="url(#sk)"/>
+<circle cx="330" cy="215" r="150" fill="#fff3bf"/>
+<g fill="#f8d65a"><path d="M0 560V300h70v-60h90v110h60V210h80v350zM560 560V190h95v-40h40v40h50v130h60V230h110v60h85v270z"/></g>
+<g fill="#eebb00"><path d="M0 560V400h60v-40h110v80h70v-50h100v170zM420 560V370h90v40h110v-80h90v90h130v-50h160v190z"/></g>
+<g fill="#ffe27a"><path d="M80 385h18v22H80zM115 385h18v22h-18zM80 425h18v22H80zM115 425h18v22h-18zM265 415h18v22h-18zM300 415h18v22h-18zM735 440h18v22h-18zM860 395h18v22h-18zM895 395h18v22h-18zM930 395h18v22h-18z"/></g>
+<rect x="-2000" y="520" width="5000" height="121" fill="#2a2a30"/><rect x="-2000" y="520" width="5000" height="9" fill="#fff"/>
+<g fill="#ffe27a"><path d="M30 612h110v8H30zM230 612h110v8H230zM430 612h110v8H430zM630 612h110v8H630zM830 612h110v8H830zM1030 612h110v8h-110zM1230 612h110v8h-110zM1430 612h110v8h-110zM1630 612h110v8h-110zM1830 612h110v8h-110zM-170 612h110v8h-110zM-370 612h110v8h-110z"/></g>
+<!-- רכב -->
+<g><ellipse cx="860" cy="556" rx="190" ry="10" fill="#101014"/>
+<path d="M672 530v-58q2-26 36-32l54-10 52-66q10-12 28-12h170v178z" fill="#fff"/><path d="M672 500h340v30H672z" fill="#d5d8de"/>
+<path d="M786 430l42-52q6-6 14-6h42v58z" fill="url(#gl)"/><path d="M900 372h112v58H900z" fill="#0a3fa8"/><path d="M892 372v150" stroke="#b9bec8" stroke-width="3"/><path d="M905 448h28" stroke="#16161a" stroke-width="6" stroke-linecap="round"/>
+<path d="M672 470h20q10 0 10 9t-10 9h-20z" fill="#ffcc00"/>
+<g id="cw"><circle cx="756" cy="528" r="35" fill="#16161a"/><circle cx="756" cy="528" r="17" fill="#c7cbd3"/><circle cx="756" cy="528" r="5" fill="#16161a"/></g><use href="#cw" x="200"/></g>
+<!-- קטנוע -->
+<ellipse cx="470" cy="588" rx="290" ry="13" fill="#101014"/>
+<g stroke="#16161a" stroke-width="5" stroke-linecap="round" opacity=".75"><path d="M800 250h90M815 300h120M795 350h70"/></g>
+<g id="sw"><circle cx="270" cy="522" r="64" fill="#16161a"/><circle cx="270" cy="522" r="37" fill="#d5d8de"/><circle cx="270" cy="522" r="25" fill="#8f95a1"/><circle cx="270" cy="522" r="9" fill="#16161a"/></g><use href="#sw" x="370"/>
+<path d="M322 300L270 522" stroke="#70757f" stroke-width="15" stroke-linecap="round"/>
+<path d="M190 508q8-72 82-72 62 0 76 56-36-26-76-24-44 2-82 40z" fill="#fff"/><path d="M348 492q-36-26-76-24-44 2-82 40 30-52 84-54 50 0 74 38z" fill="#cfd3da"/>
+<path d="M296 282q30-20 56-2l56 180h66l18-72q8-26 40-26h130q56 2 60 50 0 50-46 62-24-34-66-34-54 0-72 62H396q-20 0-27-20z" fill="#fff"/>
+<path d="M369 482l-8-26 47 4h66l6-24 236-18q-4 46-44 56-24-34-66-34-54 0-72 62H396q-20 0-27-20z" fill="#cfd3da"/>
+<path d="M300 308q-26 2-28 24 2 18 34 20z" fill="#fff3bf" stroke="#16161a" stroke-width="4"/>
+<path d="M498 362q0-22 28-22h170q16 0 16 22z" fill="#16161a"/>
+<path d="M694 430h26v20h-28z" fill="#d8271c"/>
+<path d="M326 286l8-44 44-8" fill="none" stroke="#16161a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 250l-28-34" stroke="#16161a" stroke-width="6"/><ellipse cx="296" cy="206" rx="18" ry="13" fill="#16161a"/>
+<!-- ארגז -->
+<path d="M590 342h150v-12H590z" fill="#16161a"/><rect x="584" y="160" width="176" height="172" rx="14" fill="#0a3fa8"/><path d="M724 160h22q14 0 14 14v144q0 14-14 14h-22z" fill="#072c78"/><path d="M584 204v-30q0-14 14-14h148q14 0 14 14v30z" fill="#2a63d6"/>
+<rect x="602" y="228" width="108" height="48" rx="6" fill="#ffcc00" stroke="#16161a" stroke-width="4"/><path d="M606 232h10v40h-10z" fill="#0a3fa8"/><text text-anchor="middle" font-family="Rubik,Arial" font-weight="800" font-size="20" fill="#16161a"><tspan x="662" y="249">בדרך</tspan><tspan x="662" y="269">אליך</tspan></text>
+<!-- רוכב -->
+<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M536 330L424 348 430 446" stroke="#2c2f3a" stroke-width="54"/><path d="M424 348l6 98" stroke="#22242d" stroke-width="44"/></g>
+<path d="M394 440h58q10 2 10 22h-94q0-18 26-22z" fill="#16161a"/>
+<path d="M440 196q40-26 84 4 48 44 46 134-40 24-96 8-4-60-34-96-14-28 0-50z" fill="#d8271c"/><path d="M510 190q62 40 60 144-20 12-44 13 6-90-16-157z" fill="#a91a12"/><path d="M462 278l104-12 3 20-102 14z" fill="#fff3bf"/>
+<path d="M484 222L432 286 372 246" fill="none" stroke="#d8271c" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/><path d="M486 236l-52 62-34-22" fill="none" stroke="#a91a12" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="368" cy="243" r="19" fill="#16161a"/>
+<path d="M388 124q2-64 66-66 66 2 68 68 0 62-56 66h-46q-26-2-32-30z" fill="#fff"/><path d="M486 66q36 16 36 60 0 62-56 66h-20q52-26 40-126z" fill="#cfd3da"/><path d="M384 108h68q12 0 12 12v16q0 16-18 16h-58q-8-20-4-44z" fill="#22242d"/><path d="M394 116h44l-14 12h-32z" fill="#7ea9e8"/>
+</svg>
+</div></section>
+
+<style>
+.lead{max-width:44em;margin-top:14px;font-size:18px;color:var(--mute)}
+.sv{margin-top:32px;border-top:2px solid var(--ink)}
+.sv article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.9fr) 150px;gap:10px 32px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}
+.sv h3{font-size:26px}.sv p{color:var(--mute)}
+.pick{min-height:46px;border:2px solid var(--ink);background:none;color:var(--ink);border-radius:10px;font:700 16px Rubik,Arial;cursor:pointer;padding:8px 14px}.pick:hover{background:var(--y);color:#16161a}
+.fleet{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:44px}
+.fleet svg{width:92px;height:56px;display:block;margin-bottom:10px;color:var(--ink)}
+@media(max-width:760px){.sv article{grid-template-columns:minmax(0,1fr)}.pick{justify-self:start}.fleet{grid-template-columns:minmax(0,1fr);gap:24px}}
+</style>
+<section class="band" id="services"><div class="in">
+<h2>במה אנחנו מתמחים</h2>
+<p class="lead">במשלוחים שלא יכולים לחכות. השליח שאסף מכם הוא זה שמוסר ביעד, במסירה ישירה ובלי מרכזי מיון בדרך.</p>
+<div class="sv">
+<article><h3>איסוף מיידי תוך שעה</h3><p>שליח יוצא אליכם מיד, מכל נקודה בארץ, ונוסע ישירות למסירה. למסמכים דחופים, חלקי חילוף וציוד שחייב להגיע עכשיו.</p><button class="pick" data-s="urgent">להזמנה</button></article>
+<article><h3>מהיום להיום</h3><p>איסוף גמיש בתוך 4 שעות או עד סוף היום, ומסירה באותו יום. מתאים לעסקים ולחנויות, ובמחיר מוזל.</p><button class="pick" data-s="h4">להזמנה</button></article>
+<article><h3>מהיום למחר</h3><p>אוספים היום ומוסרים מחר. הבחירה המשתלמת כשיש קצת זמן: 50% הנחה במרחק של מעל 30 ק״מ.</p><button class="pick" data-s="next">להזמנה</button></article>
+</div>
+<div class="fleet">
+<div><svg viewBox="0 0 92 56" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="43" r="10"/><circle cx="72" cy="43" r="10"/><path d="M18 43l8-30h10M28 22l10 21h24q2-12 12-13l-4-6H48l-4 19"/><rect x="58" y="4" width="22" height="17" rx="2" fill="#ffcc00"/></svg><h3>אופנוע</h3><p>מעטפות, חבילות ועד 3 ארגזים. הדרך המהירה בתוך הפקקים.</p></div>
+<div><svg viewBox="0 0 92 56" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 43H4V31l14-5L30 12h30l16 14 12 4v13h-7M33 43h28" /><path d="M30 26h32" stroke="#ffcc00" stroke-width="6"/><circle cx="23" cy="43" r="9"/><circle cx="71" cy="43" r="9"/></svg><h3>רכב</h3><p>3 עד 15 ארגזים, ציוד נפחי ומשלוחים שצריכים להגיע יבשים ומוגנים.</p></div>
+<div><svg viewBox="0 0 92 56" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="32" y="5" width="56" height="36" fill="#ffcc00"/><path d="M32 16H16L4 29v13h7M31 43h32"/><circle cx="21" cy="44" r="9"/><circle cx="72" cy="44" r="9"/></svg><h3>הובלה גדולה</h3><p>מעל 15 ארגזים או מטען חריג. מתאימים רכב ומחיר לפי הצורך.</p></div>
+</div>
+</div></section>
+
+<style>
+#prices{background:var(--soft)}
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 56px;margin-top:30px}
+.pr .num{font-size:clamp(60px,9vw,104px);font-weight:800;line-height:1;display:block;margin:6px 0}
+.pr .num small{font-size:.45em}
+.adj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;list-style:none;padding:0;margin:32px 0 0}
+.adj li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line)}.adj b{white-space:nowrap}
+.deal{background:var(--y);color:#16161a;border-radius:12px;padding:18px 22px;margin-top:30px;font-size:18px}.deal b{font:800 26px/1.2 Rubik,Arial;display:block;margin-bottom:4px}.ex{margin-top:38px}.ex h3{margin-bottom:10px}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:11px 6px;border-top:1px solid var(--line)}th{font-weight:600;color:var(--mute);border:0}td:nth-child(n+3){font-weight:700}
+.note{color:var(--mute);font-size:15px;margin-top:14px}
+@media(max-width:680px){.pr,.adj{grid-template-columns:minmax(0,1fr)}th,td{font-size:15px;padding-inline:3px}}
+</style>
+<section class="band" id="prices"><div class="in">
+<h2>המחיר ידוע מראש</h2>
+<p class="lead">המחירים לפני מע״מ. משלמים ישירות לשליח באיסוף או במסירה, או מראש דרכנו.</p>
+<div class="pr">
+<div><h3>אופנוע</h3><span class="num">70<small>₪</small></span><p><b>82.60₪ כולל מע״מ</b></p><p>עד 5 ק״מ. כל ק״מ נוסף: 3₪.</p></div>
+<div><h3>רכב</h3><span class="num">100<small>₪</small></span><p><b>118₪ כולל מע״מ</b></p><p>עד 7 ק״מ. כל ק״מ נוסף: 5₪. למסירה בתל אביב מתווספים 30₪.</p></div>
+</div>
+<p class="deal"><b>50% הנחה מעל 30 ק״מ</b> במשלוח מהיום למחר, או כשיש טווח של יותר מ-10 שעות מהאיסוף עד המסירה. במקום ההנחות האחרות.</p>
+<ul class="adj">
+<li>איסוף מיידי תוך שעה <b>20% תוספת</b></li>
+<li>מהיום להיום, איסוף גמיש <b>20% הנחה</b></li>
+<li>מהיום למחר, עד 30 ק״מ <b>20% הנחה</b></li>
+<li>תזמון עם טווח איסוף מעל שעתיים <b>20% הנחה</b></li>
+<li>השליח רק מעמיס או רק פורק <b>10% הנחה</b></li>
+<li>בלי העמסה ובלי פריקה <b>20% הנחה</b></li>
+<li>כמה מסירות במסלול אחד <b>לפי סך הק״מ</b></li>
+<li>הובלה גדולה <b>בתיאום</b></li>
+</ul>
+<div class="ex"><h3>דוגמאות, לפני מע״מ, תוספות והנחות</h3>
+<table><thead><tr><th>מסלול</th><th>ק״מ</th><th>אופנוע</th><th>רכב</th></tr></thead><tbody id="ex"></tbody></table>
+<p class="note">המרחקים הם הערכה לפי ערים. המחיר הסופי מאושר בוואטסאפ לפי הכתובות המדויקות.</p></div>
+</div></section>
+
+<style>
+.of{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;margin-top:28px;align-items:start}
+fieldset{border:0;border-top:2px solid var(--ink);margin:0 0 30px;padding:18px 0 0}legend{font:700 21px Rubik,Arial;padding:0;padding-inline-end:12px}
+.g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+label.f{display:block;font-weight:600;font-size:16px}
+input,select,textarea{display:block;width:100%;min-height:48px;margin-top:5px;padding:10px 12px;border:1.5px solid var(--mute);border-radius:9px;background:var(--bg);color:var(--ink);font:400 17px Assistant,Arial}
+textarea{min-height:84px;resize:vertical}[aria-invalid=true]{border-color:var(--err);border-width:2px}
+.ops{display:grid;gap:8px}.ops.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.op{position:relative;display:block;border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;cursor:pointer}
+.op input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;min-height:0;cursor:pointer}
+.op b{display:block}.op span{color:var(--mute);font-size:15px}
+.op:has(:checked){background:var(--y);border-color:#16161a;color:#16161a}.op:has(:checked) span{color:#3b3930}
+.op:has(:focus-visible){outline:3px solid var(--lk);outline-offset:2px}
+.stop{margin-bottom:20px}.sh{display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.lnk{background:none;border:0;color:var(--lk);font:700 16px Assistant,Arial;text-decoration:underline;cursor:pointer;min-height:44px;padding:0 4px}
+.kn{font-weight:400;font-size:14px;color:var(--mute);display:block;margin-top:3px}
+.tk{position:sticky;top:90px;background:var(--y);color:#16161a;border:2px solid #16161a;border-radius:14px;overflow:hidden}
+.tk::before{content:"";display:block;height:14px;background:var(--blue)}
+.tk>div{padding:20px 22px 24px}.tk .num{font-size:58px;font-weight:800;line-height:1.1;display:block;margin:2px 0 6px}.tk .num.w{font-size:25px;line-height:1.3}
+.tk ul{list-style:none;padding:0;margin:0 0 16px}.tk li{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-top:1px solid #16161a40;font-size:16px}
+.tk .btn{width:100%}.tk .er{color:#8d130d;font-weight:700;margin-top:10px}.tk .er:empty{display:none}
+#done{margin-top:28px;max-width:720px}#done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--soft);border-radius:12px;padding:18px;margin:18px 0}
+#done .btn.go{background:var(--blue);border-color:var(--blue)}#done .btn.alt{color:var(--ink);border-color:var(--ink)}
+@media(max-width:900px){.of{grid-template-columns:minmax(0,1fr);gap:0}.tk{position:static}}
+@media(max-width:560px){.g,.ops.three{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="order"><div class="in">
+<h2>הזמנת שליח</h2>
+<form class="of" id="form" novalidate>
+<div>
+<fieldset><legend>מתי צריך?</legend><div class="ops" id="whenOps"></div>
+<div class="g hide" id="sched" style="margin-top:14px"><label class="f">יום האיסוף<input type="date" id="date"></label><span></span><label class="f">משעה<input type="time" id="t1"></label><label class="f">עד שעה (לא חובה)<input type="time" id="t2"></label><label class="f">מסירה עד יום (לא חובה)<input type="date" id="dd"></label><label class="f">מסירה עד שעה<input type="time" id="dt"></label></div></fieldset>
+<fieldset><legend>מה שולחים?</legend><div class="ops three" id="sizeOps"></div>
+<label class="f" style="margin-top:14px">העמסה ופריקה<select id="load"><option value="both">השליח מעמיס ופורק</option><option value="load">השליח מעמיס בלבד (10% הנחה)</option><option value="unload">השליח פורק בלבד (10% הנחה)</option><option value="none">בלי העמסה ובלי פריקה (20% הנחה)</option></select></label></fieldset>
+<fieldset><legend>איסוף</legend><div class="g">
+<label class="f">עיר<input id="pc" list="cities" autocomplete="off"></label><label class="f">רחוב ומספר<input id="pa"></label>
+<label class="f">איש קשר<input id="pn" autocomplete="name"></label><label class="f">טלפון<input id="pp" type="tel" dir="ltr" autocomplete="tel" style="text-align:right"></label></div></fieldset>
+<fieldset><legend>מסירה</legend><div id="stops"></div><button type="button" class="lnk" id="add">הוספת מסירה נוספת</button></fieldset>
+<fieldset><legend>איך משלמים?</legend><div class="ops three" id="payOps"></div></fieldset>
+<label class="f" style="margin-bottom:28px">הערות לשליח (לא חובה)<textarea id="notes" placeholder="מה בחבילה, קומה, קוד כניסה"></textarea></label>
+</div>
+<aside class="tk" aria-live="polite"><div><h3>מחיר משוער</h3><span class="num w" id="total"></span><p id="vat" style="margin-bottom:14px"></p><ul id="lines"></ul><p id="tip" class="hide" style="margin:0 0 14px;font-weight:600"></p><button class="btn" id="send" type="submit">המשך להזמנה</button><p class="er" id="er" role="alert"></p></div></aside>
+</form>
+<div id="done" class="hide" tabindex="-1"><h3>נשאר רק לשלוח</h3><p>ההזמנה עוד לא נשלחה. לחצו לפתיחת וואטסאפ ושלחו את ההודעה, ונחזור אליכם עם אישור.</p><pre id="msg"></pre>
+<div class="cta"><a class="btn go" id="waGo" target="_blank" rel="noopener">שליחה בוואטסאפ</a><button class="btn alt" id="copy">העתקת ההזמנה</button><button class="lnk" id="back">חזרה לעריכה</button><button class="lnk" id="again">הזמנה חדשה</button></div></div>
+<datalist id="cities"></datalist>
+</div></section>
+
+<style>
+#world{background:var(--blue);color:#fff;overflow:hidden}
+#world .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center}
+#world p{margin:14px 0 22px;font-size:18px;max-width:34em}
+#world .btn{background:var(--y);border-color:var(--y);color:#16161a}#world .btn.alt{background:none;border-color:#fff;color:#fff}
+#world svg{width:100%;max-width:430px;margin:auto;display:block}
+footer{background:#16161a;color:#f4f3ec}footer .in{display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center}footer a{color:#fff;font-weight:700;display:inline-block;padding:9px 0}footer a.plate{color:#16161a;padding:0}
+@media(max-width:700px){#world .in{grid-template-columns:minmax(0,1fr)}#world svg{max-width:280px}}
+</style>
+<section class="band" id="world"><div class="in">
+<div><h2>מישראל לכל מדינה בעולם</h2><p>משלוחים בינלאומיים מהיום להיום, לחבילות ומסמכים שחייבים לצאת עכשיו. כל משלוח מתואם אישית לפי היעד, התכולה והטיסות הזמינות, ולכן מזמינים אותו ישירות מולנו.</p>
+<div class="cta"><a class="btn" data-wa="שלום, אני צריך משלוח בינלאומי מישראל. יעד: ">וואטסאפ לתיאום</a><a class="btn alt" data-tel></a></div></div>
+<svg viewBox="0 0 430 300" aria-hidden="true"><circle cx="215" cy="290" r="220" fill="#1f5bd0"/><path d="M215 70a220 220 0 0 1 220 220v10H300q-2-145-85-230z" fill="#164bb4"/><g fill="none" stroke="#6f9cf2" stroke-width="2"><ellipse cx="215" cy="290" rx="95" ry="220"/><path d="M215 70v230M20 190q195 50 390 0M68 125q147 34 294 0"/></g><path d="M300 215Q225 25 62 150" fill="none" stroke="#ffcc00" stroke-width="5" stroke-dasharray="3 13" stroke-linecap="round"/><circle cx="300" cy="215" r="11" fill="#ffcc00"/><circle cx="62" cy="150" r="9" fill="#fff"/><g transform="translate(192 82) rotate(-10)"><path d="M-52 2q6-11 26-11h62l16-22h11l-5 24q6 3 5 9-2 8-14 8H-32q-18 0-20-8z" fill="#fff"/><path d="M-32 10h81q12 0 14-8-50 7-115 0 2 8 20 8z" fill="#c3d3f2"/><path d="M-10 2h26l26 34H28z" fill="#ffcc00"/></g></svg>
+</div></section>
+<footer class="band" id="contact" style="padding-block:34px"><div class="in"><a class="plate" href="#top"><i><svg viewBox="0 0 20 26" width="15" aria-hidden="true"><path d="M10 1a9 9 0 0 1 9 9c0 6-9 15-9 15S1 16 1 10a9 9 0 0 1 9-9z" fill="#fff"/><circle cx="10" cy="10" r="3.6" fill="#0a3fa8"/></svg></i><b>בדרך אליך</b></a><span>שליחויות אקספרס בכל הארץ</span><span>טלפון: <a data-tel dir="ltr"></a></span><a data-wa="שלום, אשמח לפרטים על משלוח">וואטסאפ</a></div></footer>
+
+<script>
+{
+// ===== הגדרות לעריכה =====
+const PHONE = "054-9252094", WA = "972549252094";
+const RATE = { s:{base:70,upTo:5,km:3}, m:{base:100,upTo:7,km:5} };
+const TLV_CAR_FEE = 30;            // תוספת לרכב שמוסר בתל אביב
+const PCT = { urgent:20, h4:-20, eod:-20, next:-20, range:-20, oneSide:-10, none:-20 };
+const LONG = { km:30, hours:10, pct:-50 };  // מעל 30 ק״מ + מהיום למחר או טווח מעל 10 שעות. מחליף את שאר ההנחות, לא מצטבר
+const VAT = 18;                    // אחוז מע״מ. לעדכן כאן אם ישתנה (ובמחירון: 82.60 / 118)
+const ROAD = 1.3;                  // יחס בין קו אווירי לכביש
+const WHEN = [["urgent","מיידי","איסוף תוך שעה, 20% תוספת"],["h4","מהיום להיום","איסוף בתוך 4 שעות, 20% הנחה"],["eod","מהיום להיום, בנחת","איסוף עד סוף היום, 20% הנחה"],["next","מהיום למחר","איסוף היום ומסירה מחר, 20% הנחה. מעל 30 ק״מ: 50%"],["sched","יום ושעה שתבחרו","טווח איסוף מעל שעתיים: 20% הנחה. מעל 30 ק״מ וטווח מעל 10 שעות: 50%"]];
+const SIZE = [["s","אופנוע","מעטפה, חבילה או עד 3 ארגזים"],["m","רכב","3 עד 15 ארגזים"],["l","הובלה גדולה","מעל 15 ארגזים"]];
+const PAY = [["pickup","לשליח באיסוף","משלמים כשהשליח אוסף"],["drop","לשליח במסירה","משלמים כשהמשלוח נמסר"],["pre","מראש, דרכנו","נשלח פרטי תשלום בוואטסאפ"]];
+const C = `תל אביב|תל אביב יפו|יפו,32.0853,34.7818;רמת גן,32.0684,34.8248;גבעתיים,32.0706,34.81;בני ברק,32.084,34.8338;חולון,32.0114,34.7748;בת ים,32.0231,34.7503;פתח תקווה|פתח תקוה,32.084,34.8878;ראשון לציון|ראשלצ,31.973,34.7925;רמת השרון,32.1461,34.8392;הרצליה,32.1663,34.8436;כפר סבא,32.175,34.907;רעננה,32.1848,34.8714;הוד השרון,32.15,34.889;נתניה,32.3215,34.8532;רחובות,31.8928,34.8113;נס ציונה,31.93,34.799;לוד,31.951,34.895;רמלה,31.929,34.873;יהוד|יהוד מונוסון,32.0333,34.8885;אור יהודה,32.03,34.857;קריית אונו|קרית אונו,32.063,34.856;גבעת שמואל,32.078,34.851;מודיעין,31.8969,35.0104;ראש העין,32.0956,34.9566;כפר דניאל,31.9331,34.9339;גדרה,31.813,34.78;יבנה,31.878,34.739;אשדוד,31.804,34.655;ירושלים,31.7683,35.2137;שוהם,31.999,34.946;באר יעקב,31.942,34.835;כפר יונה,32.317,34.935;קדימה|צורן,32.275,34.915;אלעד,32.052,34.951;חדרה,32.434,34.919;פרדס חנה|כרכור|פרדס חנה כרכור,32.475,34.97;זכרון יעקב|זיכרון יעקב,32.57,34.95;קיסריה,32.5,34.9;חיפה,32.794,34.9896;אשקלון,31.6688,34.5743;קריית גת|קרית גת,31.61,34.764;קריית מלאכי|קרית מלאכי,31.729,34.747;באר שבע,31.253,34.7915;גן יבנה,31.787,34.708;מזכרת בתיה,31.853,34.845;קריית עקרון|קרית עקרון,31.86,34.819;בית דגן,32,34.824;סביון,32.046,34.873;גני תקווה,32.062,34.873;מבשרת ציון,31.798,35.15;בית שמש,31.747,34.989;מודיעין עילית,31.933,35.043;כפר קאסם,32.114,34.976;טירה,32.234,34.949;טייבה,32.266,34.997;כוכב יאיר,32.216,34.993;תל מונד,32.251,34.919;אבן יהודה,32.27,34.88;פרדסיה,32.305,34.904;אלפי מנשה,32.173,35.018;אריאל,32.106,35.179;מעלה אדומים,31.777,35.298;אילת,29.5577,34.9519;דימונה,31.07,35.033;ערד,31.258,35.213;ירוחם,30.988,34.93;מצפה רמון,30.61,34.801;אופקים,31.314,34.62;נתיבות,31.423,34.589;שדרות,31.525,34.596;רהט,31.393,34.754;עומר,31.268,34.849;להבים,31.373,34.816;מיתר,31.326,34.937;עכו,32.928,35.082;נהריה,33.006,35.094;כרמיאל,32.915,35.295;טבריה,32.795,35.531;צפת,32.965,35.496;קריית שמונה|קרית שמונה,33.208,35.57;ראש פינה,32.969,35.543;חצור הגלילית,32.981,35.544;קצרין,32.992,35.69;מעלות תרשיחא|מעלות,33.017,35.271;עפולה,32.608,35.289;נצרת,32.7,35.297;נוף הגליל,32.708,35.327;מגדל העמק,32.677,35.24;יקנעם|יקנעם עילית,32.659,35.11;בית שאן,32.497,35.497;קריית טבעון|קרית טבעון,32.72,35.127;קריית אתא|קרית אתא,32.806,35.106;קריית ביאליק|קרית ביאליק,32.828,35.085;קריית מוצקין|קרית מוצקין,32.837,35.077;קריית ים|קרית ים,32.849,35.069;נשר,32.771,35.04;טירת כרמל,32.761,34.971;עתלית,32.69,34.94;אור עקיבא,32.507,34.918;בנימינה,32.521,34.946;חריש,32.46,35.045;אום אל פחם,32.517,35.153;שפרעם,32.806,35.17;סחנין,32.864,35.297;דלית אל כרמל|דאלית אל כרמל,32.694,35.047;ביתר עילית,31.698,35.12;אפרת,31.654,35.15;גבעת זאב,31.861,35.17;קרני שומרון,32.172,35.096;קלנסווה,32.285,34.981`.split(";").map(r=>{const [n,a,b]=r.split(",");return{n:n.split("|"),la:+a,lo:+b}});
+// ===== סוף הגדרות =====
+const $=i=>document.getElementById(i), rad=n=>document.querySelector(`[name=${n}]:checked`).value, clean=s=>s.replace(/["'׳״\-־.]/g," ").replace(/\s+/g," ").trim();
+const city=s=>{const t=clean(s).replace(/^ת א$/,"תל אביב");return C.find(c=>c.n.some(n=>n===t))};
+const dist=(a,b)=>{if(!a||!b)return null;const r=Math.PI/180,x=Math.sin((b.la-a.la)*r/2)**2+Math.cos(a.la*r)*Math.cos(b.la*r)*Math.sin((b.lo-a.lo)*r/2)**2;return a===b?3:Math.max(1,Math.ceil(12742*Math.asin(Math.sqrt(x))*ROAD*2)/2)};
+const price=(v,km,pct=0,tlv=false)=>{const R=RATE[v];return Math.round((R.base+Math.max(0,km-R.upTo)*R.km)*(1+pct/100))+(v==="m"&&tlv?TLV_CAR_FEE:0)};
+const gross=n=>{const x=Math.round(n*(100+VAT))/100;return(Number.isInteger(x)?x:x.toFixed(2))+"₪"};
+const mins=t=>+t.slice(0,2)*60+ +t.slice(3), pad=n=>String(n).padStart(2,"0"), iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`, dmy=s=>s.split("-").reverse().join("/");
+
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=`https://wa.me/${WA}?text=${encodeURIComponent(a.dataset.wa)}`;a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("[data-tel]").forEach(a=>{a.href="tel:+"+WA;a.textContent=PHONE});
+$("cities").innerHTML=C.map(c=>`<option value="${c.n[0]}">`).join("");
+const ops=(n,L)=>L.map(([v,b,s],i)=>`<label class="op"><input type="radio" name="${n}" id="${n}-${v}" value="${v}"${i?"":" checked"}><b>${b}</b><span>${s}</span></label>`).join("");
+$("whenOps").innerHTML=ops("when",WHEN);$("sizeOps").innerHTML=ops("size",SIZE);$("payOps").innerHTML=ops("pay",PAY);
+$("ex").innerHTML=[["תל אביב","רמת גן"],["יהוד","הרצליה"],["תל אביב","ירושלים"],["ראשון לציון","חיפה"],["חיפה","באר שבע"]].map(([a,b])=>{const k=dist(city(a),city(b));return`<tr><td>${a} – ${b}</td><td>${k}</td><td>${price("s",k)}₪</td><td>${price("m",k)}₪</td></tr>`}).join("");
+
+let uid=0;
+const stops=()=>[...document.querySelectorAll(".stop")], q=(s,c)=>s.querySelector("."+c);
+function addStop(d={}){
+  const s=document.createElement("div"),i=++uid;s.className="stop";
+  s.innerHTML=`<div class="sh"><b></b><button type="button" class="lnk rm">הסרה</button></div><div class="g"><label class="f">עיר<input class="c" id="c${i}" list="cities" autocomplete="off"></label><label class="f">רחוב ומספר<input class="a" id="a${i}"></label><label class="f">איש קשר<input class="n" id="n${i}"></label><label class="f">טלפון (לא חובה)<input class="p" id="p${i}" type="tel" dir="ltr" style="text-align:right"></label><label class="f"><span class="kl"></span><input class="k" id="k${i}" type="number" min="0" step="0.5" inputmode="decimal"><span class="kn"></span></label></div>`;
+  for(const k of "canpk")q(s,k).value=d[k]||"";if(d.man)s.dataset.man=1;
+  q(s,"k").addEventListener("input",()=>{if(q(s,"k").value)s.dataset.man=1;else delete s.dataset.man});
+  q(s,"rm").onclick=()=>{s.remove();upd()};
+  $("stops").append(s);return s;
+}
+// שעות מתחילת האיסוף עד סוף הטווח: שעת סיום האיסוף או מועד המסירה האחרון, המאוחר מביניהם
+function span(){
+  const d=$("date").value,a=$("t1").value;if(!d||!a)return 0;const t0=new Date(`${d}T${a}`),e=[];
+  if($("t2").value)e.push(new Date(`${d}T${$("t2").value}`));if($("dd").value&&$("dt").value)e.push(new Date(`${$("dd").value}T${$("dt").value}`));
+  return e.length?(Math.max(...e)-t0)/36e5:0;
+}
+function calc(){
+  const v=rad("size"),w=rad("when"),l=$("load").value,S=stops(),L=[];let pct=0,km=0,ok=true,tlv=false;
+  if(v==="l")return{big:true};
+  for(const s of S){const k=parseFloat(q(s,"k").value);if(!(k>=0))ok=false;else km+=k;if(city(q(s,"c").value)===C[0])tlv=true}
+  const ad=(t,p)=>{pct+=p;L.push([t,(p>0?"תוספת ":"הנחה ")+Math.abs(p)+"%"])};
+  if(w==="sched"){const a=$("t1").value,b=$("t2").value;if(a&&b&&mins(b)-mins(a)>120)ad("טווח איסוף רחב",PCT.range)}
+  else ad(WHEN.find(x=>x[0]===w)[1],PCT[w]);
+  if(l==="none")ad("בלי העמסה ופריקה",PCT.none);else if(l!=="both")ad(l==="load"?"העמסה בלבד":"פריקה בלבד",PCT.oneSide);
+  if(v==="m"&&tlv)L.push(["מסירה בתל אביב",`תוספת ${TLV_CAR_FEE}₪`]);
+  const long=ok&&km>LONG.km&&(w==="next"||w==="sched"&&span()>LONG.hours);
+  if(long){pct=0;L.splice(0);ad("מעל 30 ק״מ, "+(w==="next"?"מהיום למחר":"טווח מעל 10 שעות"),LONG.pct);if(v==="m"&&tlv)L.push(["מסירה בתל אביב",`תוספת ${TLV_CAR_FEE}₪`])}
+  return{ok,km,L,tip:ok&&!long&&km>LONG.km?price(v,km,LONG.pct,tlv):0,base:ok?price(v,km):0,total:ok?price(v,km,pct,tlv):0};
+}
+function upd(){
+  let prev=city($("pc").value);const S=stops();
+  S.forEach((s,i)=>{
+    q(s,"sh").firstChild.textContent=S.length>1?"מסירה "+(i+1):"לאן מוסרים?";q(s,"rm").classList.toggle("hide",S.length<2);
+    q(s,"kl").textContent=i?"ק״מ מהמסירה הקודמת":"ק״מ מהאיסוף";
+    const raw=q(s,"c").value.trim(),c=city(raw),d=dist(prev,c);
+    if(!s.dataset.man)q(s,"k").value=d??"";
+    q(s,"kn").textContent=s.dataset.man?"הוזן ידנית":d?"הערכה לפי הערים, אפשר לתקן":raw&&(i||$("pc").value.trim())?"לא זיהינו את אחת הערים, נא להזין ק״מ":"מחושב אוטומטית אחרי בחירת הערים";
+    prev=c;
+  });
+  $("sched").classList.toggle("hide",rad("when")!=="sched");
+  const r=calc(),T=$("total");T.classList.toggle("w",!r.ok);
+  T.textContent=r.big?"בתיאום אישי":r.ok?r.total+"₪":"בחרו ערים כדי לראות מחיר";
+  $("lines").innerHTML=(r.big?[]:[...(r.ok?[[`${rad("size")==="s"?"אופנוע":"רכב"}, ${r.km} ק״מ`,r.base+"₪"]]:[]),...r.L]).map(([a,b])=>`<li><span>${a}</span><b>${b}</b></li>`).join("");
+  $("vat").innerHTML=r.ok?`לפני מע״מ<br><b style="font-size:20px">${gross(r.total)} כולל מע״מ</b>`:r.big?"המחיר ייקבע לפני מע״מ":"";
+  $("tip").classList.toggle("hide",!r.tip);$("tip").textContent=r.tip?`אפשר לחכות למחר? המחיר יורד ל-${r.tip}₪ לפני מע״מ`:"";
+}
+let tried=false;
+function check(){
+  const bad=[],m=(e,x)=>{e.setAttribute("aria-invalid",x);if(x)bad.push(e)},ph=e=>e.value.replace(/\D/g,"").length<9;let msg="חסרים פרטים בשדות המסומנים.";
+  const sch=rad("when")==="sched",now=new Date();
+  m($("date"),sch&&(!$("date").value||$("date").value<iso(now)));
+  const past=sch&&$("date").value===iso(now)&&$("t1").value&&mins($("t1").value)<now.getHours()*60+now.getMinutes();
+  m($("t1"),sch&&(!$("t1").value||past));if(past)msg="שעת האיסוף כבר עברה.";
+  const rev=sch&&$("t1").value&&$("t2").value&&mins($("t2").value)<=mins($("t1").value);m($("t2"),!!rev);if(rev)msg="שעת הסיום צריכה להיות אחרי שעת ההתחלה.";
+  const D=$("dd").value,H=$("dt").value,early=sch&&D&&H&&$("t1").value&&`${D}T${H}`<=`${$("date").value}T${$("t2").value||$("t1").value}`;
+  m($("dd"),sch&&(!!H&&!D||!!early));m($("dt"),sch&&(!!D&&!H||!!early));if(early)msg="מועד המסירה צריך להיות אחרי האיסוף.";
+  for(const i of["pc","pa","pn"])m($(i),!$(i).value.trim());m($("pp"),ph($("pp")));
+  for(const s of stops()){for(const k of"can")m(q(s,k),!q(s,k).value.trim());m(q(s,"p"),!!q(s,"p").value.trim()&&ph(q(s,"p")));m(q(s,"k"),rad("size")!=="l"&&!(parseFloat(q(s,"k").value)>=0))}
+  $("er").textContent=bad.length?msg:"";return bad;
+}
+function message(){
+  const r=calc(),w=rad("when"),W=WHEN.find(x=>x[0]===w),V=i=>$(i).value.trim(),S=stops();
+  const when=w==="sched"?`${dmy(V("date"))} ${V("t1")}${V("t2")?" עד "+V("t2"):""}${V("dd")?`, מסירה עד ${dmy(V("dd"))} ${V("dt")}`:""}`:`${W[1]} (${W[2].split(",")[0]}), הוזמן ב-${dmy(iso(new Date()))}`;
+  return["הזמנת משלוח – בדרך אליך","",`מתי: ${when}`,`רכב: ${SIZE.find(x=>x[0]===rad("size"))[1]}`,`העמסה ופריקה: ${$("load").selectedOptions[0].text.replace(/ \(.*/,"")}`,"",`איסוף: ${V("pa")}, ${V("pc")}`,`איש קשר: ${V("pn")}, ${V("pp")}`,
+  ...S.flatMap((s,i)=>["",`מסירה${S.length>1?" "+(i+1):""}: ${q(s,"a").value.trim()}, ${q(s,"c").value.trim()}`,`איש קשר: ${q(s,"n").value.trim()}${q(s,"p").value.trim()?", "+q(s,"p").value.trim():""}`]),
+  ...(V("notes")?["","הערות: "+V("notes")]:[]),"",r.big?"מחיר: בתיאום":`מחיר משוער: ${r.total}₪ לפני מע״מ, ${gross(r.total)} כולל מע״מ (${r.km} ק״מ)`,`תשלום: ${PAY.find(x=>x[0]===rad("pay"))[1]}`].join("\n");
+}
+const view=d=>{$("form").classList.toggle("hide",d);$("done").classList.toggle("hide",!d)};
+$("form").addEventListener("submit",e=>{e.preventDefault();tried=true;const b=check();if(b.length){b[0].focus();return}
+  const t=message();$("msg").textContent=t;$("waGo").href=`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;view(true);$("order").scrollIntoView();$("done").focus({preventScroll:true})});
+$("form").addEventListener("input",()=>{upd();if(tried)check()});
+$("add").onclick=()=>{const s=addStop();upd();q(s,"c").focus()};
+$("back").onclick=()=>view(false);
+$("again").onclick=()=>{$("form").reset();$("stops").innerHTML="";addStop();tried=false;document.querySelectorAll("[aria-invalid]").forEach(e=>e.removeAttribute("aria-invalid"));$("date").value=iso(new Date());view(false);upd()};
+$("copy").onclick=async()=>{let t="הועתק";try{await navigator.clipboard.writeText($("msg").textContent)}catch{t="ההעתקה נחסמה, סמנו את הטקסט ידנית"}$("copy").textContent=t;setTimeout(()=>$("copy").textContent="העתקת ההזמנה",2200)};
+document.querySelectorAll(".pick").forEach(b=>b.onclick=()=>{$("when-"+b.dataset.s).checked=true;view(false);upd();$("order").scrollIntoView()});
+const ids=["date","t1","t2","load","pc","pa","pn","pp","notes","dd","dt"],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({f:ids.map(i=>$(i).value),w:rad("when"),z:rad("size"),y:rad("pay"),s:stops().map(s=>({...Object.fromEntries([..."canpk"].map(k=>[k,q(s,k).value])),man:!!s.dataset.man}))}));
+const start=(d={})=>{$("date").min=iso(new Date());$("date").value=iso(new Date());if(d?.f)ids.forEach((id,i)=>$(id).value=d.f[i]??"");if(d?.w&&$("when-"+d.w))$("when-"+d.w).checked=true;if(d?.z&&$("size-"+d.z))$("size-"+d.z).checked=true;if(d?.y&&$("pay-"+d.y))$("pay-"+d.y).checked=true;(d?.s?.length?d.s:[{}]).forEach(addStop);upd()};
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>
